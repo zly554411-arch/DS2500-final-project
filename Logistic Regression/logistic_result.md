@@ -1,4 +1,4 @@
-## Logistic Regression
+# Logistic Regression
 # Variables Selection
 Independent Variables(features): 'payment_plan_days', 'payment_method_id', 'plan_list_price', 'actual_amount_paid'
 
