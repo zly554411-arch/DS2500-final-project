@@ -16,10 +16,10 @@ from sklearn.metrics import (
 # Load Dataset and Variables Selection 
 #-------------------------------------
 # sample: only 1000 observations
-#df = pd.read_csv("kkbox_transactions_sample.csv")
+df = pd.read_csv("kkbox_transactions_sample.csv")
 
 # original dataset
-df = pd.read_csv("kkbox_transactions.csv")
+# df = pd.read_csv("kkbox_transactions.csv")
 
 # Independent Variables
 features = [
